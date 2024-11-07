@@ -11,7 +11,7 @@ Associado a [AIP](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8
 Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/Seguran%C3%A7a) <br>
 
 [Treinamento Microsoft Purview](https://learn.microsoft.com/pt-br/training/purview/) - OK<br>
-[Descobrir dados confiáveis usando o Microsoft Purview~](https://learn.microsoft.com/pt-br/training/modules/discover-trusted-data-use-azure-purview/4-use-asset-power-bi) - [Parei aqui](https://learn.microsoft.com/pt-br/training/modules/discover-trusted-data-use-azure-purview/3-browse-assets) - ... <br>
+[Descobrir dados confiáveis usando o Microsoft Purview~](https://learn.microsoft.com/pt-br/training/modules/discover-trusted-data-use-azure-purview/4-use-asset-power-bi) - [Parei aqui](https://learn.microsoft.com/pt-br/training/modules/discover-trusted-data-use-azure-purview/4-use-asset-power-bi) - ... <br>
 [SC-200: Reduzir as ameaças usando o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/sc-200-mitigate-threats-using-microsoft-purview/) <br>
 [Implementa a retenção, a Descoberta eletrônica e a Conformidade de comunicações no Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-retention-ediscovery-communication-compliance/) <br>
 
