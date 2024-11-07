@@ -27,3 +27,4 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Como criar uma política de DLP (Data Loss Prevention) no Microsoft 365](https://www.youtube.com/watch?v=Jzf3-pOlJvI&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=16)<br>
 [Pesquisar Dados pessoais de forma automática no portal do Office 365 ](https://account.microsoft.com/account/privacy) - [[TOP]]<br>
 [How to enable Azure SQL Data Assets Discovery using Microsoft Purview(Azure Purview)](https://www.youtube.com/watch?v=POmSNtCTn9w&list=PLDgHYwLUl4HhMLL7FuU-MBaz6eZAuG3pe&index=6) - [[Projeto]]<br>
+[Administração da Conformidade e Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/courses/sc-400t00) <br>
