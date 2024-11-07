@@ -22,6 +22,7 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Gerencie a proteção de dados usando rótulos de confidencialidade](https://learn.microsoft.com/pt-br/training/modules/explore-sensitivity-labels-microsoft-365/2-manage-data-protection-use-sensitivity-labels) <br>
 
 [Explore Microsoft Purview Data Loss Prevention](https://learn.microsoft.com/pt-br/training/modules/explore-examine-data-loss-prevention-microsoft-365/?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f&ns-enrollment-type=Collection&ns-enrollment-id=25m3hz635zop) <br>
+[Data Loss Prevention: Envio de e-mail com dados sensíveis para aprovação](https://www.youtube.com/watch?v=EyB3761z6BA) <br>
 [Implement Microsoft Purview Data Loss Prevention](https://learn.microsoft.com/pt-br/training/modules/implement-data-loss-prevention-policies-microsoft-365/?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f&ns-enrollment-type=Collection&ns-enrollment-id=25m3hz635zop) <br>
 [Como criar uma política de DLP (Data Loss Prevention) no Microsoft 365](https://www.youtube.com/watch?v=Jzf3-pOlJvI&list=PLHam2S7509zIgcHlX1rNHQf2mkQJey9fw&index=16)<br>
 [Pesquisar Dados pessoais de forma automática no portal do Office 365 ](https://account.microsoft.com/account/privacy) - [[TOP]]<br>
