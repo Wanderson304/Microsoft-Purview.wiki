@@ -21,3 +21,7 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Gerencie a proteção de dados usando rótulos de confidencialidade](https://learn.microsoft.com/pt-br/training/modules/explore-sensitivity-labels-microsoft-365/2-manage-data-protection-use-sensitivity-labels) <br>
 [Curso Microsoft Purview](https://www.udemy.com/course/microsoft-purview-t/?srsltid=AfmBOorG4wU1esh73xQ6QgrIshgKtiiGcg6jg1y9oI1B_jR9JV7RFTSw&couponCode=ST16MT28125) <br>
 
+**Outros**
+
+[nvestigar alertas de prevenção contra perda de dados no Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/respond-to-data-loss-prevention-alerts-microsoft-365/3-investigate-data-loss-prevention-alerts-microsoft-365-compliance) <br>
+
