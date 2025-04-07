@@ -20,9 +20,9 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Implement data classification of sensitive information](https://learn.microsoft.com/pt-br/collections/25m3hz635zop?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f) - [[Conhecer muito]]<br>
 [Gerencie a proteção de dados usando rótulos de confidencialidade](https://learn.microsoft.com/pt-br/training/modules/explore-sensitivity-labels-microsoft-365/2-manage-data-protection-use-sensitivity-labels) <br>
 [Curso Microsoft Purview](https://www.udemy.com/course/microsoft-purview-t/?srsltid=AfmBOorG4wU1esh73xQ6QgrIshgKtiiGcg6jg1y9oI1B_jR9JV7RFTSw&couponCode=ST16MT28125) <br>
-[SC-400 Microsoft Information Protect Admin - January 2025](https://www.udemy.com/course/sc-400-microsoft-information-protection-administrator-june-2023/?srsltid=AfmBOoqChgIvOqIT-5MPu7q1_fr-EaC3Qw1UKz-kOZH0mrDADL3gAnP8&couponCode=2021PM25
+[SC-400 Microsoft Information Protect Admin - January 2025](https://www.udemy.com/course/sc-400-microsoft-information-protection-administrator-june-2023/?srsltid=AfmBOoqChgIvOqIT-5MPu7q1_fr-EaC3Qw1UKz-kOZH0mrDADL3gAnP8&couponCode=2021PM25) <br>
 
-) <br>
+Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
 
