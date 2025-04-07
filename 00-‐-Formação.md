@@ -20,6 +20,9 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Implement data classification of sensitive information](https://learn.microsoft.com/pt-br/collections/25m3hz635zop?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f) - [[Conhecer muito]]<br>
 [Gerencie a proteção de dados usando rótulos de confidencialidade](https://learn.microsoft.com/pt-br/training/modules/explore-sensitivity-labels-microsoft-365/2-manage-data-protection-use-sensitivity-labels) <br>
 [Curso Microsoft Purview](https://www.udemy.com/course/microsoft-purview-t/?srsltid=AfmBOorG4wU1esh73xQ6QgrIshgKtiiGcg6jg1y9oI1B_jR9JV7RFTSw&couponCode=ST16MT28125) <br>
+[Course MS Information Protection Administrator SC-400](https://www.udemy.com/course/microsoft-365-information-protection-administrator-sc-400/?srsltid=AfmBOopd5-Cqaj_T5thcHWZoGWSl7MHecJaKQ-ugDIU4uCaFz2TzAg6i&couponCode=KEEPLEARNINGBR) <br>
+[Implement Microsoft Purview Data Loss Prevention](https://learn.microsoft.com/pt-br/training/modules/implement-data-loss-prevention-policies-microsoft-365/) <br>
+[Como criar uma política de DLP (Data Loss Prevention) no Microsoft 365](https://www.youtube.com/watch?v=Jzf3-pOlJvI) <br>
 
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
