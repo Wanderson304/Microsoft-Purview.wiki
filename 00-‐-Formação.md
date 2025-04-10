@@ -29,6 +29,13 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [Como criar uma política de DLP (Data Loss Prevention) no Microsoft 365](https://www.youtube.com/watch?v=Jzf3-pOlJvI) <br>
 [DLP PARA ADMINISTRADORES (PREVENÇÃO CONTRA PERDA DE DADOS NO MICROSOFT PURVIEW)](https://pay.hotmart.com/Y95532716G?off=dtt2trdu&checkoutMode=10&_ga=2.91747162.1330860265.1741011787-1256606359.1713527418&_gl=1*3k88t9*_gcl_au*ODkwMTg4NTczLjE3MzczOTQ4NTk.*_ga*MTI1NjYwNjM1OS4xNzEzNTI3NDE4*_ga_GQH2V1F11Q*MTc0MTAzMTgxNS45MzguMS4xNzQxMDMzMTAzLjYwLjAuMA..&_hi=eyJjaWQiOiIxNzQzNzkxNjY5MzY1NTMxMDgzNDAxMzY0NjcxMjAwIiwiYmlkIjoiMTc0Mzc5MTY2OTM2NTUzMTA4MzQwMTM2NDY3MTIwMCIsInNpZCI6IjNlZGNjNzg0NjRjNTQ1NmJhMTFjMjdlZWYyNjM2NTJjIn0=.1744031138730&bid=1744031143477) <br>
 
+[SC-400: Implementar a Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/implement-information-protection/) <br>
+[SC-400: Implementar o gerenciamento de registros e do ciclo de vida de dados](https://learn.microsoft.com/pt-br/training/paths/implement-information-governance/) <br>
+[Implementar a proteção de informações e a prevenção de perda de dados com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-information-protection-data-loss-prevention/) <br>
+[SC-400 - Monitorizar e investigar dados e atividades com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/m365-monitor-investigate-activities-microsoft-purview/) <br>
+[SC-400: Gerir o Insider e o Risco de Privacidade no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/m365-manage-insider-privacy-risk/) <br>
+[SC-400 - Information Protection and Compliance Administrator Associate](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
+
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
 **Outros**
