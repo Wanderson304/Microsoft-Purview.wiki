@@ -36,6 +36,8 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 [SC-400 - Monitorizar e investigar dados e atividades com o Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/m365-monitor-investigate-activities-microsoft-purview/) <br>
 [SC-400: Gerir o Insider e o Risco de Privacidade no Microsoft 365](https://learn.microsoft.com/pt-br/training/paths/m365-manage-insider-privacy-risk/) <br>
 [SC-400 - Information Protection and Compliance Administrator Associate](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
+[SC-400 - Marcos Vinicius](https://www.youtube.com/watch?v=7AAIsw0qKzk&list=PLLmKXx1axFMyH4gFSuiSa6FNc-n5-9_2A) <br>
+
 
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
