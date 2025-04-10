@@ -14,6 +14,7 @@ Associado a [AIP](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8
 Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/Seguran%C3%A7a) <br>
 
 [Treinamento Microsoft Purview](https://learn.microsoft.com/pt-br/training/purview/) - OK<br>
+[Microsoft Security, Compliance, and Identity Fundamentals: descrever os recursos das soluções de conformidade da Microsoft](https://learn.microsoft.com/pt-br/training/paths/describe-capabilities-of-microsoft-compliance-solutions/) - ... <br>
 [Implementa a retenção, a Descoberta eletrônica e a Conformidade de comunicações no Microsoft Purview](https://learn.microsoft.com/pt-br/training/paths/purview-implement-retention-ediscovery-communication-compliance/) <br>
 [Configurar o IRM (Gerenciamento de Direitos de Informação) no Centro de Administração do SharePoint Online](https://learn.microsoft.com/pt-br/purview/set-up-irm-in-sp-admin-center) <br>
 [Ofertas de conformidade da Microsoft](https://learn.microsoft.com/pt-br/compliance/regulatory/offering-home) <BR>
