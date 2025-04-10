@@ -1,5 +1,7 @@
 **Formação**
 
+[Página do produto Microsoft 365 E5 Compliance](https://www.microsoft.com/pt-br/security/business/risk-management/microsoft-purview-audit) <br>
+
 [Doc Microsoft Purview - Geral](https://learn.microsoft.com/pt-br/purview/) <br>
 [Doc Microsoft Purview - Técnica](https://learn.microsoft.com/pt-br/purview/purview) <br>
 [Doc Conformidade da Microsoft](https://learn.microsoft.com/pt-br/compliance/) - [[Dominar]] <br>
