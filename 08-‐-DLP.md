@@ -9,3 +9,4 @@
 [Pesquisar Dados pessoais de forma automática no portal do Office 365 ](https://account.microsoft.com/account/privacy) - [[TOP]]<br>
 [How to enable Azure SQL Data Assets Discovery using Microsoft Purview(Azure Purview)](https://www.youtube.com/watch?v=POmSNtCTn9w&list=PLDgHYwLUl4HhMLL7FuU-MBaz6eZAuG3pe&index=6) - [[Projeto]]<br>
 [Administração da Conformidade e Proteção de Informações no Microsoft 365](https://learn.microsoft.com/pt-br/training/courses/sc-400t00) <br>
+[DLP na Prática: Como Funciona a Prevenção de Perda de Dados (Data Loss Prevention)](https://www.youtube.com/watch?v=sfgawHxyh5Y) <br>
