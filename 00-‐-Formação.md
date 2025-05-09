@@ -44,4 +44,5 @@ Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/
 **Outros**
 
 [Nvestigar alertas de prevenção contra perda de dados no Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/respond-to-data-loss-prevention-alerts-microsoft-365/3-investigate-data-loss-prevention-alerts-microsoft-365-compliance) <br>
+[Como criar rotulagem de e-mail com o AIP (Azure Information Protection) no Microsoft 365](https://www.youtube.com/watch?v=CTA6Hb_uMRA) - [[TOP]] <br>
 
