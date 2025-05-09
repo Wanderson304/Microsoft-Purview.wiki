@@ -41,6 +41,8 @@ Associado a [Office 365 - Segurança](https://github.com/Wanderson304/GSTI-Suppo
 
 Siga para o roteiro de [Certificações SC-400](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/3.0-Certifica%C3%A7%C3%B5es) <br>
 
+Siga pata [AIP](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/8.0-AIP) <br>
+
 **Outros**
 
 [Nvestigar alertas de prevenção contra perda de dados no Microsoft Purview](https://learn.microsoft.com/pt-br/training/modules/respond-to-data-loss-prevention-alerts-microsoft-365/3-investigate-data-loss-prevention-alerts-microsoft-365-compliance) <br>
