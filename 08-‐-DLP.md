@@ -2,6 +2,8 @@
 
 [Doc DLP](https://learn.microsoft.com/pt-br/purview/endpoint-dlp-getting-started) <br>
 
+Associado a [Politica de retenção](https://github.com/Wanderson304/Microsoft-Purview/wiki/10-%E2%80%90-Politica-de-reten%C3%A7%C3%A3o) <br>
+
 [Explore Microsoft Purview Data Loss Prevention](https://learn.microsoft.com/pt-br/training/modules/explore-examine-data-loss-prevention-microsoft-365/?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f&ns-enrollment-type=Collection&ns-enrollment-id=25m3hz635zop) <br>
 [Data Loss Prevention: Envio de e-mail com dados sensíveis para aprovação](https://www.youtube.com/watch?v=EyB3761z6BA) <br>
 [Implement Microsoft Purview Data Loss Prevention](https://learn.microsoft.com/pt-br/training/modules/implement-data-loss-prevention-policies-microsoft-365/?WT.mc_id=cloudskillschallenge_5675b9c6-4dbe-4b1b-abcf-a8fbccdb149f&ns-enrollment-type=Collection&ns-enrollment-id=25m3hz635zop) <br>
